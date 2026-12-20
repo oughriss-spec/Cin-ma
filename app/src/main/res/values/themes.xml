@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.CineStream" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF120E1A</item>
+        <item name="android:statusBarColor">#FF120E1A</item>
+        <item name="android:navigationBarColor">#FF120E1A</item>
+    </style>
+</resources>

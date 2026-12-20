@@ -1,0 +1,3 @@
+# Copiez ce fichier en "local.properties" et ajoutez votre clé TMDB (gratuite)
+# https://www.themoviedb.org/settings/api
+TMDB_API_KEY=VOTRE_CLE_ICI
